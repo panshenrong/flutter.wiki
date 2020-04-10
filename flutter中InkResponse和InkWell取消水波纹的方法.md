@@ -1,0 +1,1 @@
+将highlightColor为透明，同时设置radius为0
